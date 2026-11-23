@@ -41,3 +41,23 @@ example
 # generated native folders
 /ios
 /android
+
+# Python baseline and ML outputs
+.venv/
+baseline_output/
+regression_output/
+rf_output/
+xgboost_output/
+quantile_output/
+conformal_output/
+gru_output/
+lstm_output/
+anomaly_output/
+changepoint_output/
+ramp_output/
+*.pt
+*.pth
+*.joblib
+*.pyc
+*.db
+__pycache__/

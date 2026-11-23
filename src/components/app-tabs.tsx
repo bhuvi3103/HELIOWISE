@@ -27,6 +27,13 @@ export default function AppTabs() {
           renderingMode="template"
         />
       </NativeTabs.Trigger>
-    </NativeTabs>
+      <NativeTabs.Trigger name="forecast">
+        <NativeTabs.Trigger.Label>Forecast</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon
+          src={require('@/assets/images/tabIcons/explore.png')}
+          renderingMode="template"
+        />
+      </NativeTabs.Trigger>
+</NativeTabs>
   );
 }

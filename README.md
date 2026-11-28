@@ -45,49 +45,7 @@ Planned / developing stack
 - Data inputs: Prepared pilot datasets; weather-data and real-system integrations are planned
 📱 Application
 HelioWise is being developed as an Android application. The mobile app is intended to provide solar-generation forecasts and related monitoring insights in an accessible interface.
-🚀 Getting started
-Prerequisites
-- Node.js version compatible with the project's Expo SDK (use the version specified by the project)
-- npm
-- Android Studio and Android SDK for Android development
-- Python 3.10+ (adjust to backend requirements)
-- Git
-1. Clone the repository
-git clone <your-repository-url>
-cd heliowise
-2. Install mobile dependencies
-npm install
-3. Start the Expo development server
-npx expo start
-Use the Expo CLI prompts to launch the app on an emulator or connected device. Android-specific project instructions may vary depending on the repository's native configuration.
-4. Set up the backend
-From the backend directory (adjust the path if your repository structure differs):
-cd backend
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-Configure the backend environment variables using the project's environment configuration. Do not commit secrets, tokens, credentials, or private API keys.
 
-Run the backend using the entry point and command configured in the project. For a typical FastAPI setup, this may look like:
-uvicorn app.main:app --reload
-If configured, API documentation will be available at /docs on the local backend server.
-📊 Pilot data
-The initial pilot dataset covers two installation identifiers in Puducherry and two in Chennai. It contains 15-minute observations across 2024–2025. The pilot data is prepared for model experimentation; the README does not imply that all records are live telemetry or that measured generation, irradiance, and fault-history fields are available for every record.
-🗺️ Roadmap
-- [x] Prepare pilot dataset for forecasting experiments
-- [x] Train and evaluate an initial XGBoost forecasting model
-- [x] Explore forecast intervals and anomaly detection
-- [x] Evaluate ramp-event prediction
-- [ ] Integrate forecasts with mobile-app screens
-- [ ] Implement and validate backend/API integration
-- [ ] Integrate live weather inputs
-- [ ] Connect real solar installation telemetry
-- [ ] Validate performance using real operational data
-- [ ] Add alerts and historical analytics
-- [ ] Prepare for production deployment
-🔒 Disclaimer
-HelioWise is an experimental project. Forecasts and anomaly indicators are informational and should not be used as the sole basis for safety-critical, financial, or operational decisions. Model performance may vary depending on weather, installation, data quality, and operating conditions.
-👥 Project team
 Built as a collaborative project by the HelioWise team.
 📄 License
 A license has not yet been specified. All rights remain with the repository owner until a license is added.
